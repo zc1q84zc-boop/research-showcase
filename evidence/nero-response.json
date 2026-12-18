@@ -1,0 +1,41 @@
+{
+  "mode": "Offline system identification on successful teleoperation recordings",
+  "source": "NERO response identification, identification.json, mean_abs_mm_by_model",
+  "episodes": 70,
+  "folds": 10,
+  "held_out_per_fold": 7,
+  "unit": "mm, temporal mean of Euclidean fingertip distance per episode, averaged over episodes and support samples",
+  "conditions": [
+    {
+      "support_episodes": 1,
+      "uncompensated": 5.1606,
+      "delay": 2.068,
+      "first_order_with_delay": 2.0596
+    },
+    {
+      "support_episodes": 3,
+      "uncompensated": 5.1606,
+      "delay": 2.0009,
+      "first_order_with_delay": 1.9792
+    },
+    {
+      "support_episodes": 5,
+      "uncompensated": 5.1606,
+      "delay": 1.9871,
+      "first_order_with_delay": 1.9623
+    },
+    {
+      "support_episodes": 10,
+      "uncompensated": 5.1606,
+      "delay": 1.974,
+      "first_order_with_delay": 1.9451
+    },
+    {
+      "support_episodes": 63,
+      "uncompensated": 5.1606,
+      "delay": 1.9618,
+      "first_order_with_delay": 1.9192
+    }
+  ],
+  "limitation": "Same-day successful records only. No grasp outcome measured after correction."
+}

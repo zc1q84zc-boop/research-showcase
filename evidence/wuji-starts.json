@@ -1,0 +1,46 @@
+{
+  "mode": "MuJoCo 4.1.0",
+  "policy": "02850",
+  "seconds": 30,
+  "repeats_each": 1,
+  "source": "pose_test_02850/results.json, six side-grip entries in video order. Original reference excluded.",
+  "criteria": "Valid initial grasp, 30 s, net rotation >= 720 deg, peak tilt <= 5 deg, hand contact throughout, no end-face or foreign contact. Evaluated before rounding.",
+  "side_grips": [
+    {
+      "start": "基准侧握",
+      "net_deg": 725.2843,
+      "peak_tilt_deg": 4.82343,
+      "passed": true
+    },
+    {
+      "start": "握高 8 mm",
+      "net_deg": 675.323,
+      "peak_tilt_deg": 5.1829,
+      "passed": false
+    },
+    {
+      "start": "握低 8 mm",
+      "net_deg": 721.9599,
+      "peak_tilt_deg": 5.27514,
+      "passed": false
+    },
+    {
+      "start": "拇指外展目标 +8°",
+      "net_deg": 720.4809,
+      "peak_tilt_deg": 5.00066,
+      "passed": false
+    },
+    {
+      "start": "食指屈曲目标 −8°",
+      "net_deg": 723.2744,
+      "peak_tilt_deg": 4.76648,
+      "passed": true
+    },
+    {
+      "start": "握低＋拇指移位",
+      "net_deg": 722.5958,
+      "peak_tilt_deg": 5.47108,
+      "passed": false
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "simulation_short": {
+    "date": "2026-12-16",
+    "source": "late_stroke_1216, second batch, selected strategies from route.json",
+    "protocol": "12 x 60 s plus 36 x 30 s, omit first 5 s, count zero rotation after termination, mean across conditions.",
+    "results": [
+      {
+        "strategy": "动态接力",
+        "conditions": 48,
+        "complete": 20,
+        "drop": 23,
+        "tilt": 5,
+        "planned_window_deg_per_s": 10.21
+      },
+      {
+        "strategy": "食指推进",
+        "conditions": 48,
+        "complete": 12,
+        "drop": 27,
+        "tilt": 9,
+        "planned_window_deg_per_s": 9.48
+      },
+      {
+        "strategy": "全幅减压",
+        "conditions": 48,
+        "complete": 25,
+        "drop": 21,
+        "tilt": 2,
+        "planned_window_deg_per_s": 10.93
+      }
+    ],
+    "video_case": {
+      "mass_g": 305,
+      "duration_s": 60,
+      "results": [
+        {
+          "strategy": "食指推进",
+          "net_deg": 1292.62,
+          "post_start_deg_per_s": 21.73,
+          "handoffs": 0
+        },
+        {
+          "strategy": "动态接力",
+          "net_deg": 1084.93,
+          "post_start_deg_per_s": 18.12,
+          "handoffs": 5
+        }
+      ]
+    }
+  },
+  "simulation_120s": {
+    "date": "2026-12-18",
+    "source": "cycle_1218/summary.csv",
+    "criterion": "Complete 120 s with positive net rotation in every 10 s window. Centered also requires axial excursion within ±10 mm.",
+    "results": [
+      {
+        "group": "全部",
+        "version": "Supported",
+        "n": 68,
+        "sustained": 32,
+        "sustained_and_centered": 12
+      },
+      {
+        "group": "全部",
+        "version": "Budget",
+        "n": 68,
+        "sustained": 35,
+        "sustained_and_centered": 12
+      },
+      {
+        "group": "复测",
+        "version": "Supported",
+        "n": 50,
+        "sustained": 24,
+        "sustained_and_centered": 11
+      },
+      {
+        "group": "复测",
+        "version": "Budget",
+        "n": 50,
+        "sustained": 27,
+        "sustained_and_centered": 11
+      },
+      {
+        "group": "留出",
+        "version": "Supported",
+        "n": 18,
+        "sustained": 8,
+        "sustained_and_centered": 1
+      },
+      {
+        "group": "留出",
+        "version": "Budget",
+        "n": 18,
+        "sustained": 8,
+        "sustained_and_centered": 1
+      }
+    ]
+  },
+  "hardware_observation": {
+    "date": "2026-12-16",
+    "source": "Two synchronized wrist-relative video measurement summaries (resets.csv)",
+    "trials": 2,
+    "measurable_resets": 27,
+    "upward_label_motion": 25,
+    "still_higher_after_600ms": 21,
+    "unit": "Repeated observations from two trials, neither independent runs nor metric displacement."
+  }
+}

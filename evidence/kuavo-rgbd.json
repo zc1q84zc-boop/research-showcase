@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-16",
+  "mode": "MuJoCo 2.3.7, Kuavo 5W and YUBI",
+  "source": "RGB-D checks, serial and variable summary.json",
+  "scope": "Ideal overhead RGB-D, fixed stations. Repeated detections of one item count separately.",
+  "groups": [
+    {
+      "group": "serial",
+      "boxes": 10,
+      "boxes_passed": 10,
+      "items": 50,
+      "scans": 60,
+      "detections": 150,
+      "unmatched": 0,
+      "max_xy_mm": 0.378842
+    },
+    {
+      "group": "variable",
+      "boxes": 10,
+      "boxes_passed": 10,
+      "items": 52,
+      "scans": 62,
+      "detections": 164,
+      "unmatched": 0,
+      "max_xy_mm": 0.700581
+    }
+  ]
+}

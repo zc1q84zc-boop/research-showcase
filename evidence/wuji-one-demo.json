@@ -1,0 +1,84 @@
+{
+  "study": "Wuji 2.1 • V20.3",
+  "date": "2026-12-18",
+  "mode": "MuJoCo simulation, fixed wrist, two-axis fixture",
+  "seeds": 4,
+  "physical_groups_per_seed": 36,
+  "directions_per_group": 4,
+  "trial_ms": 1200,
+  "counts": [
+    {
+      "action": "main",
+      "label": "全部",
+      "n": 576,
+      "zero_demo": 256,
+      "one_demo": 314,
+      "numerical_one_demo": 321,
+      "difference_pp": 10.0694
+    },
+    {
+      "action": "positive_x",
+      "label": "正向横移",
+      "n": 144,
+      "zero_demo": 64,
+      "one_demo": 85,
+      "numerical_one_demo": 89,
+      "difference_pp": 14.5833
+    },
+    {
+      "action": "negative_x",
+      "label": "负向横移",
+      "n": 144,
+      "zero_demo": 51,
+      "one_demo": 82,
+      "numerical_one_demo": 85,
+      "difference_pp": 21.5278
+    },
+    {
+      "action": "positive_diag",
+      "label": "正向斜移",
+      "n": 144,
+      "zero_demo": 102,
+      "one_demo": 95,
+      "numerical_one_demo": 98,
+      "difference_pp": -4.8611
+    },
+    {
+      "action": "reverse_axis",
+      "label": "反轴旋转",
+      "n": 144,
+      "zero_demo": 39,
+      "one_demo": 52,
+      "numerical_one_demo": 49,
+      "difference_pp": 9.0278
+    }
+  ],
+  "contrasts": [
+    {
+      "contrast": "one_demo minus zero_demo",
+      "paired_wins": 134,
+      "paired_losses": 76,
+      "delta_pp": 10.0694,
+      "interval_95_pp": [
+        5.0347,
+        15.1042
+      ],
+      "p_holm": 0.0013502
+    },
+    {
+      "contrast": "one_demo minus numerical_one_demo",
+      "paired_wins": 16,
+      "paired_losses": 23,
+      "delta_pp": -1.2153,
+      "interval_95_pp": [
+        -3.2986,
+        0.8681
+      ],
+      "p_holm": 1.0
+    }
+  ],
+  "interval": "Within-seed bootstrap of whole physical groups, 20,000 resamples. Intervals are per contrast.",
+  "test": "Two-sided exact sign flips by physical group, Holm adjustment over six primary contrasts.",
+  "source": "V20.3 frozen protocol, rates.csv checked against outcomes.csv, primary.csv",
+  "limitation": "The one-demo condition can change routing. Results concern nominal simulator demonstrations only."
+}

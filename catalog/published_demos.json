@@ -58,5 +58,38 @@
     "sha256": "26bb35f031a5de7478bd61cad5aa20b8f6ac954e39758736068a9151af7e25ed",
     "source": "B2_sim2real/reproduced_results/policy-smoke-20260812-141818/rough_medium__center/episode.mp4",
     "scope": "MuJoCo simulation; 2026-08-12; center replicate only"
+  },
+  {
+    "id": "wuji-starts",
+    "title": "Wuji2 六种侧握起点",
+    "video": "demos/december/wuji-starts.mp4",
+    "preview": "demos/december/wuji-starts.jpg",
+    "bytes": 1264269,
+    "sha256": "7a1912e9688e3e029f02c2c75d524d775abb54e3586c397e273c7feaaea421e0",
+    "source": "pose_test_02850/comparison.mp4",
+    "scope": "MuJoCo simulation, six 30 s tracks at 4x, one run per condition",
+    "duration_s": 7.55
+  },
+  {
+    "id": "sharpa-handoff",
+    "title": "Sharpa 中指到无名指的力矩交接",
+    "video": "demos/december/sharpa-handoff.mp4",
+    "preview": "demos/december/sharpa-handoff.jpg",
+    "bytes": 1849174,
+    "sha256": "31027300694edb70fb3681ab4a624f64e23429611fa1c53bcb2a67cdfea3e934",
+    "source": "late_stroke_1216/slow_32700032.mp4",
+    "scope": "Soft-bottle simulation, 0.25x playback, one selected trial",
+    "duration_s": 17.2
+  },
+  {
+    "id": "sharpa-compare",
+    "title": "Sharpa 动态接力和食指推进",
+    "video": "demos/december/sharpa-compare.mp4",
+    "preview": "demos/december/sharpa-compare.jpg",
+    "bytes": 2484710,
+    "sha256": "4ab2d0e2415486055f2109ff3ce1765e8deaf6d06ae4efe57859f21a785e9e90",
+    "source": "late_stroke_1216/compare_32700032.mp4",
+    "scope": "Two simulated strategies in one condition, seconds 30 to 38 at 1x",
+    "duration_s": 8.0
   }
 ]

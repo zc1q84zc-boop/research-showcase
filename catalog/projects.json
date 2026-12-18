@@ -380,5 +380,112 @@
       "https://github.com/zc1q84zc-boop/dual-franka-yubi-isaac-sim"
     ],
     "entry": ""
+  },
+  {
+    "id": "wuji-one-demo",
+    "title": "Wuji2 单条示范与多指接触控制",
+    "area": "少样本操作",
+    "status": "固定腕双轴夹具仿真，576 个配对场景",
+    "summary": "比较一条与零条标称仿真示范对四个动作方向的影响。",
+    "features": [
+      "物理组内配对",
+      "候选动作等预算比较",
+      "按方向检查收益与损失"
+    ],
+    "evidence": [
+      "evidence/wuji-one-demo.json"
+    ],
+    "limits": [
+      "示范也可能改变试探路线",
+      "同分布物理条件，未测试真人示范或实机迁移"
+    ],
+    "source": [],
+    "entry": "projects/wuji-one-demo.md"
+  },
+  {
+    "id": "wuji-starts",
+    "title": "Wuji2 手内旋转与起始握姿",
+    "area": "灵巧操作",
+    "status": "六条侧握轨迹，两条通过全部判据",
+    "summary": "同一策略改变握持高度和手指目标，比较净转角与峰值倾角。",
+    "features": [
+      "六路同步回放",
+      "接触、倾角、转角联合判定"
+    ],
+    "evidence": [
+      "evidence/wuji-starts.json"
+    ],
+    "limits": [
+      "直接使用仿真状态",
+      "每个起点一次，无法估计随机成功率"
+    ],
+    "source": [],
+    "entry": "projects/wuji-starts.md"
+  },
+  {
+    "id": "sharpa-rotation",
+    "title": "Sharpa 软瓶转动与换指接力",
+    "area": "灵巧操作",
+    "status": "仿真对照与两次实机观察",
+    "summary": "比较换指过程、转动持续时间和沿手轴的瓶身漂移。",
+    "features": [
+      "动态接力慢放",
+      "48 组短程对照",
+      "68 组两分钟对照"
+    ],
+    "evidence": [
+      "evidence/sharpa-rotation.json"
+    ],
+    "limits": [
+      "单目位移观察只在像素空间成立",
+      "18 组留出条件下居中数无提升"
+    ],
+    "source": [],
+    "entry": "projects/sharpa-rotation.md"
+  },
+  {
+    "id": "kuavo-rgbd",
+    "title": "Kuavo 5W × YUBI 搬箱与逐件复扫",
+    "area": "移动操作",
+    "status": "两组 MuJoCo 仿真各完成 10 箱",
+    "summary": "双臂搬运后在固定工位用俯视 RGB-D 逐件定位、抓取和复扫。",
+    "features": [
+      "连续和独立重置对照",
+      "分拣工位六帧预览",
+      "可离线打开的脚本流程演示"
+    ],
+    "evidence": [
+      "evidence/kuavo-rgbd.json"
+    ],
+    "limits": [
+      "理想深度与固定标定",
+      "流程动画不参与物理仿真计分"
+    ],
+    "source": [
+      "https://github.com/LejuRobotics/kuavo-ros-opensource",
+      "https://github.com/Toyota/yubi-hw"
+    ],
+    "entry": "projects/kuavo-rgbd.md"
+  },
+  {
+    "id": "nero-response",
+    "title": "NERO 遥操作响应辨识与 UMI 动作监督",
+    "area": "遥操作与数据质量",
+    "status": "70 条成功轨迹的离线分析",
+    "summary": "以留出轨迹的指尖位置误差比较延迟和一阶响应模型。",
+    "features": [
+      "按回合分折",
+      "不同支持集大小",
+      "缺失动作反馈掩码"
+    ],
+    "evidence": [
+      "evidence/nero-response.json"
+    ],
+    "limits": [
+      "同日成功记录",
+      "未测补偿后的真机成功率"
+    ],
+    "source": [],
+    "entry": "projects/nero-response.md"
   }
 ]

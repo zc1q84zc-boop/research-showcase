@@ -1,0 +1,62 @@
+[
+  {
+    "path": "demos/december/bin-rescan.gif",
+    "bytes": 191273,
+    "sha256": "eef8703645ea79ab976da4e57b022c65d9558947ad3d19e9dfda71152e5f064a",
+    "description": "6 fixed-camera simulation frames, 1 frame per second, downscaled and palette-quantized. Timing is illustrative."
+  },
+  {
+    "path": "demos/december/sharpa-compare.jpg",
+    "bytes": 164695,
+    "sha256": "ce3a4e570b2adaaee089ec837860cad23bec6e0f9a4ffc7bfe83dab79e80d461",
+    "description": "Video preview at 3 s."
+  },
+  {
+    "path": "demos/december/sharpa-compare.mp4",
+    "bytes": 2484710,
+    "sha256": "4ab2d0e2415486055f2109ff3ce1765e8deaf6d06ae4efe57859f21a785e9e90",
+    "description": "Silent H.264 simulation clip. See published_demos.json for timing."
+  },
+  {
+    "path": "demos/december/sharpa-handoff.gif",
+    "bytes": 2067426,
+    "sha256": "610928912d5fe46c9c5d2e6227eb3fcc06f738b7f1e4e014de8df4c0faf451b2",
+    "description": "Seconds 2 to 9 from the 0.25x handoff clip, sampled at 8 fps and reduced to 704 px width."
+  },
+  {
+    "path": "demos/december/sharpa-handoff.jpg",
+    "bytes": 82416,
+    "sha256": "e8202476c4667962b57f4c322a468bbbaf64ec9318c5241f5b0d7cf805f0fb54",
+    "description": "Video preview at 6 s."
+  },
+  {
+    "path": "demos/december/sharpa-handoff.mp4",
+    "bytes": 1849174,
+    "sha256": "31027300694edb70fb3681ab4a624f64e23429611fa1c53bcb2a67cdfea3e934",
+    "description": "Silent H.264 simulation clip. See published_demos.json for timing."
+  },
+  {
+    "path": "demos/december/sorting-flow.html",
+    "bytes": 704583,
+    "sha256": "0c8c794375ce8c4890547db84218c24833be66c8187b560887926d16563bf3d4",
+    "description": "Standalone scripted visualization of material flow, with Three.js and its MIT notice embedded."
+  },
+  {
+    "path": "demos/december/wuji-directions.png",
+    "bytes": 110272,
+    "sha256": "e8415754f1bec1430ac2d6163ce4be097bea67bf92ad0e092a419b9bf7a04a80",
+    "description": "Success counts divided by 144 per direction. Differences computed before rounding, in percentage points. Source: evidence/wuji-one-demo.json."
+  },
+  {
+    "path": "demos/december/wuji-starts.jpg",
+    "bytes": 74575,
+    "sha256": "d99f0a9ad9622f56aee1f0e38d2cf4c5d64c8a490d605f6faa877e1bd8250330",
+    "description": "Video preview at 6.1 s."
+  },
+  {
+    "path": "demos/december/wuji-starts.mp4",
+    "bytes": 1264269,
+    "sha256": "7a1912e9688e3e029f02c2c75d524d775abb54e3586c397e273c7feaaea421e0",
+    "description": "Silent H.264 simulation clip. See published_demos.json for timing."
+  }
+]
